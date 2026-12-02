@@ -1,4 +1,4 @@
-# اضافة خصائص خاصة بالكلاس فقط (مستقلة عن object)
+# اضافة دوال خاصة بالكلاس فقط (مستقلة عن object)
 
 
 
@@ -29,7 +29,7 @@ class Employee:
             print(i[0], ":", i[1])
     
     
-# Create An Object
+##=> instance 1
 ahmed = Employee(
     name="Ahmed", 
     age=16, 
@@ -37,7 +37,7 @@ ahmed = Employee(
     salary=16000,
     Married=0)
 
-
+##=> instance 2
 omar = Employee(
     name="omar", 
     age=16, 
@@ -45,7 +45,7 @@ omar = Employee(
     salary=16000,
     Married=0)
 
-
+##=> instance 3
 ali = Employee(
     name="ali", 
     age=16, 
@@ -56,12 +56,3 @@ ali = Employee(
 
 
 Employee.print_objects_number() #*  يطبع عدد النماذج التي تنتمي للكلاس لكن بدالة خاصة بالكلاس نفسه
-
-# # print Ahmed Object Properties
-# for i in ahmed.__dict__.items():
-#     print(i[0], ":", i[1])
-    
-# print("=========================")
-
-# # use 
-# ahmed.Say("Hello World !")
